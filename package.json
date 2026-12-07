@@ -73,7 +73,7 @@
     "@socket.io/redis-adapter": "^8.3.0",
     "@types/multer": "^2.3.0",
     "@types/web-push": "^3.6.4",
-    "aedes": "^0.51.3",
+    "aedes": "^1.2.0",
     "axios": "^1.21.1",
     "bcrypt": "^6.0.0",
     "bullmq": "^5.81.2",
